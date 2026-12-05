@@ -10,7 +10,7 @@
     \___)=(___/
 ```
 
-**`johanita@github:~$ ./dev --stack=multiplataforma --next=ciberseguridad`**
+**`Johany@github:~$ ./dev --stack=multiplataforma --next=ciberseguridad`**
 
 </div>
 
